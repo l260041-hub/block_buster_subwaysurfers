@@ -13,9 +13,8 @@
 
 // ------------------------------------------------------------
 // BLOCK BUSTER - SFML 3
-// Visual direction: Subway Edition
-// Bright sky, graffiti wall, railway tracks, painted train cars
-// as bricks, spinning gold coins, golden keys and a hoverboard.
+// Stylistic choice: Subway Surfers
+// Made by Saib — 26L-0041
 // ------------------------------------------------------------
 
 constexpr unsigned WINDOW_WIDTH = 600;
